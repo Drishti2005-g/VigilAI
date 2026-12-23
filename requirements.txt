@@ -1,0 +1,10 @@
+opencv-python
+mediapipe
+torch
+torchvision
+numpy
+flask
+requests
+pyttsx3
+scikit-learn
+matplotlib
